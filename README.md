@@ -111,5 +111,7 @@ It helped reinforce key skills in:
 
 ## 👤 Author
 
-Created by **[Your Name Here]**
+Created by **Lynex Vijez**
+
 For educational and research purposes.
+
